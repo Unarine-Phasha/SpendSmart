@@ -1,0 +1,1 @@
+CREATE DATABASE "SpendSartdb" OWNER spendsmart;
